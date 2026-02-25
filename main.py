@@ -1,4 +1,4 @@
-"""Unhidden Blend - Find and unhide hidden .blend files on Windows."""
+"""BlendUnhide - Find and unhide hidden .blend files on Windows."""
 
 import tkinter as tk
 from tkinter import filedialog, messagebox
@@ -9,7 +9,7 @@ from unhider import unhide_files
 class UnhiddenBlendApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("Unhidden Blend")
+        self.root.title("BlendUnhide")
         self.root.geometry("700x500")
         self.root.minsize(500, 400)
 
